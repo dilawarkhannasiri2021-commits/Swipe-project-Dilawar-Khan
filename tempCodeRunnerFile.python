@@ -1,0 +1,8 @@
+import re
+
+text = "My email is dilawar@example.com"
+text = "my emial is "
+pattern = r"\w+@\w+\.\w+"
+
+result = re.findall(pattern, text)
+print(result)
